@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>if else switch operator</title>
+</head>
+
+<body>
+
+    <script>
+        var a = 5
+        var b = 10
+
+        console.log(a + b);
+        console.log(a - b);
+        console.log(a * b);
+        console.log(a / b);
+        console.log(a % b);
+
+        let x = 2
+        let y = x++
+        let z = ++x
+        console.log(y)
+        console.log(z)
+
+        var m = 5
+        var n = "5"
+        console.log(m == n)
+        console.log(m === n)
+
+
+        var num = 15
+
+        if (num % 3 == 0 && num % 5 == 0) {
+            console.log("Divisible by 3 and 5")
+        }
+        else {
+            console.log("Not divisible by 3 and 5")
+        }
+
+        var num2 = -2
+
+        if (num2 < 0) {
+            console.log("The given number is Negative")
+        }
+        else {
+            console.log("The given number is Positive")
+        }
+
+
+        let day = 3
+
+        switch (day) {
+            case 1:
+                console.log("Monday");
+                break;
+            case 2:
+                console.log("Tuesday");
+                break;
+            case 3:
+                console.log("Wednesday");
+                break;
+            case 4:
+                console.log("Thursday")
+                break;
+            case 5:
+                console.log("Friday")
+                break;
+            case 6:
+                console.log("Saturday")
+                break;
+            case 7:
+                console.log("Saturday")
+                break;
+            default:
+                console.log("Invalid day")
+        }
+    </script>
+
+</body>
+
+</html>
